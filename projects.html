@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Athar Hussain</title>
+    <meta name="description" content="12 end-to-end AI projects — multi-agent LangGraph systems, RAG applications, deep learning, machine learning and data analytics.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -21,9 +22,6 @@
         <li><a href="skills.html">skills</a></li>
         <li><a href="projects.html" class="active">projects</a></li>
     </ul>
-    <button class="menu-toggle" id="menu-btn" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-    </button>
 </nav>
 
 <main>
@@ -33,16 +31,94 @@
     <div class="ph" style="margin-bottom:40px;">
         <p class="ph-pre"><span class="tp" style="font-family:var(--mono);">$</span> <span class="kw">ls</span> <span class="str">~/projects/</span></p>
         <h1 class="ph-title">Projects</h1>
-        <p class="ph-sub">11 real-world machine learning, deep learning, RAG & agentic AI projects — code, charts, and business insights.</p>
+        <p class="ph-sub">12 real-world machine learning, deep learning, RAG &amp; multi-agent AI projects — code, charts, and business insights.</p>
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 1: ShopAssist AI Agent -->
+    <!-- PROJECT 01: InsightFlow — Autonomous AI Data Analyst -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
                 <span class="pj-num">⭐ project_01</span>
+                <span class="pj-badge">complete</span>
+            </div>
+            <h2 class="pj-title">InsightFlow: Autonomous AI Data Analyst<span class="pj-ext">.py</span></h2>
+            <div class="pj-tags">
+                <span class="pj-tag">Python</span>
+                <span class="pj-tag">LangGraph</span>
+                <span class="pj-tag">LangChain</span>
+                <span class="pj-tag">FastAPI</span>
+                <span class="pj-tag">Streamlit</span>
+                <span class="pj-tag">Gemini</span>
+                <span class="pj-tag">Pandas</span>
+                <span class="pj-tag">SciPy</span>
+                <span class="pj-tag">Plotly</span>
+                <span class="pj-tag">Docker</span>
+                <span class="pj-tag">LangSmith</span>
+            </div>
+        </div>
+        <div class="pj-body">
+            <div class="pj-sec">
+                <span class="pj-sec-lbl"># overview</span>
+                <p>An <strong>autonomous, multi-agent AI data analyst</strong> that turns a raw CSV into a complete analysis — <strong>data quality assessment, exploratory analysis, statistical results, interactive visualizations, AI-generated business insights, and downloadable PDF &amp; JSON reports</strong>. A <strong>supervisor agent</strong> built with <strong>LangGraph</strong> interprets the user's request and coordinates four specialist agents: <strong>Data Understanding &amp; Quality, EDA, Statistical Analysis, and Insights &amp; Reporting</strong>. The system runs as a separate <strong>FastAPI backend</strong> and <strong>Streamlit frontend</strong>, is containerized with <strong>Docker</strong>, and is instrumented end-to-end with <strong>LangSmith</strong> tracing.</p>
+            </div>
+            <div class="pj-sec">
+                <span class="pj-sec-lbl"># key_insights</span>
+                <div class="dict-block">
+                    <span class="di"><span class="attr">insights</span><span class="pun"> = {</span></span>
+                    <span class="di ind"><span class="str">"architecture"</span><span class="pun">:</span> <span class="str">"Supervisor-based multi-agent LangGraph workflow"</span><span class="pun">,</span></span>
+                    <span class="di ind"><span class="str">"agents"</span><span class="pun">:</span> <span class="str">"4 specialists — quality, EDA, statistics, insights"</span><span class="pun">,</span></span>
+                    <span class="di ind"><span class="str">"evaluation"</span><span class="pun">:</span> <span class="str">"10/10 component · 15/15 routing · 100% micro F1"</span><span class="pun">,</span></span>
+                    <span class="di ind"><span class="str">"llm_judge"</span><span class="pun">:</span> <span class="str">"Gemini LLM-as-a-Judge — 4.4/5 overall"</span><span class="pun">,</span></span>
+                    <span class="di ind"><span class="str">"observability"</span><span class="pun">:</span> <span class="str">"LangSmith traces: routing, LLM calls, latency"</span></span>
+                    <span class="di"><span class="pun">}</span></span>
+                </div>
+            </div>
+            <div class="pj-sec">
+                <span class="pj-sec-lbl"># visual_analysis</span>
+                <div class="shots">
+                    <div class="shot">
+                        <div class="shot-img-wrap"><img src="images/insightflow/architecture.png" alt="Multi-agent architecture"></div>
+                        <div class="shot-cap"><span class="shot-name">architecture.png</span><span class="shot-txt">Supervisor routing across specialist agents.</span></div>
+                    </div>
+                    <div class="shot">
+                        <div class="shot-img-wrap"><img src="images/insightflow/streamlit_ui.png" alt="Streamlit analysis workspace"></div>
+                        <div class="shot-cap"><span class="shot-name">streamlit_ui.png</span><span class="shot-txt">Interactive Streamlit analysis workspace.</span></div>
+                    </div>
+                    <div class="shot">
+                        <div class="shot-img-wrap"><img src="images/insightflow/evaluation_report.png" alt="Evaluation results"></div>
+                        <div class="shot-cap"><span class="shot-name">evaluation_report.png</span><span class="shot-txt">Component + routing evaluation results.</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/insightflow-autonomous-ai-data-analyst" target="_blank" rel="noopener noreferrer" class="gh-btn">
+                    <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                    view full project on github →
+                </a>
+                <a href="https://insightflow-frontend-nuk1.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-streamlit">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                    🚀 Live Demo →
+                </a>
+                <a href="https://insightflow-backend-lzl7.onrender.com/docs" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                    API Docs →
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- PROJECT 02: ShopAssist AI Agent -->
+    <!-- ============================================ -->
+    <div class="pj-card" style="margin-bottom:18px;">
+        <div class="pj-top">
+            <div class="pj-meta">
+                <span class="pj-num">⭐ project_02</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">ShopAssist AI: Agentic Customer Support<span class="pj-ext">.py</span></h2>
@@ -91,12 +167,12 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec" style="display:flex; gap:10px; flex-wrap:wrap;">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/Shop-assist-ai-agent" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/Shop-assist-ai-agent" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
-                <a href="https://athars-shop-assist-ai-agent.streamlit.app/" target="_blank" class="btn btn-streamlit">
+                <a href="https://athars-shop-assist-ai-agent.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-streamlit">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                         <path d="M2 17l10 5 10-5"/>
@@ -109,12 +185,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 2: Machine Learning RAG Assistant -->
+    <!-- PROJECT 03: Machine Learning RAG Assistant -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_02</span>
+                <span class="pj-num">⭐ project_03</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Machine Learning RAG Assistant<span class="pj-ext">.py</span></h2>
@@ -148,25 +224,25 @@
                 <span class="pj-sec-lbl"># visual_analysis</span>
                 <div class="shots">
                     <div class="shot">
-                        <div class="shot-img-wrap"><img src="\images\rag_machine\Gemini_Generated_Image_uwukuyuwukuyuwuk.png" alt="RAG Architecture"></div>
+                        <div class="shot-img-wrap"><img src="images/rag_machine/Gemini_Generated_Image_uwukuyuwukuyuwuk.png" alt="RAG Architecture"></div>
                         <div class="shot-cap"><span class="shot-name">rag_architecture.png</span><span class="shot-txt">Complete RAG pipeline architecture.</span></div>
                     </div>
                     <div class="shot">
-                        <div class="shot-img-wrap"><img src="\images\rag_machine\Screenshot 2026-09-05 195638.png" alt="Chat Interface"></div>
+                        <div class="shot-img-wrap"><img src="images/rag_machine/Screenshot 2026-09-05 195638.png" alt="Chat Interface"></div>
                         <div class="shot-cap"><span class="shot-name">chat_interface.png</span><span class="shot-txt">Interactive Streamlit chat interface.</span></div>
                     </div>
                     <div class="shot">
-                        <div class="shot-img-wrap"><img src="\images\rag_machine\Screenshot 2026-09-05 200102.png" alt="Source Display"></div>
+                        <div class="shot-img-wrap"><img src="images/rag_machine/Screenshot 2026-09-05 200102.png" alt="Source Display"></div>
                         <div class="shot-cap"><span class="shot-name">chat_example.png</span><span class="shot-txt">User and app interaction.</span></div>
                     </div>
                 </div>
             </div>
-            <div class="pj-sec" style="display:flex; gap:10px; flex-wrap:wrap;">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/machine-learning-rag" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/machine-learning-rag" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
-                <a href="https://athars-ml-rag-application.streamlit.app/" target="_blank" class="btn btn-streamlit">
+                <a href="https://athars-ml-rag-application.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-streamlit">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                         <path d="M2 17l10 5 10-5"/>
@@ -179,12 +255,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 3: Diabetes Prediction ANN -->
+    <!-- PROJECT 04: Diabetes Prediction ANN -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_03</span>
+                <span class="pj-num">⭐ project_04</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Diabetes Prediction with ANN<span class="pj-ext">.py</span></h2>
@@ -226,16 +302,16 @@
                     </div>
                     <div class="shot">
                         <div class="shot-img-wrap"><img src="images/diabetes_ann/training_validation_loss.png" alt="Training Curves"></div>
-                        <div class="shot-cap"><span class="shot-name">training_curves.png</span><span class="shot-txt">Training & validation loss with early stopping.</span></div>
+                        <div class="shot-cap"><span class="shot-name">training_curves.png</span><span class="shot-txt">Training &amp; validation loss with early stopping.</span></div>
                     </div>
                 </div>
             </div>
-            <div class="pj-sec" style="display:flex; gap:10px; flex-wrap:wrap;">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/diabetes-ann-pytorch" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/diabetes-ann-pytorch" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
-                <a href="https://athars-diabetes-ann-pytorch.streamlit.app/" target="_blank" class="btn btn-streamlit">
+                <a href="https://athars-diabetes-ann-pytorch.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-streamlit">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                         <path d="M2 17l10 5 10-5"/>
@@ -248,12 +324,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 4: CIFAR-10 CNN Classification -->
+    <!-- PROJECT 05: CIFAR-10 CNN Classification -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_04</span>
+                <span class="pj-num">⭐ project_05</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">CIFAR-10 CNN Classification<span class="pj-ext">.py</span></h2>
@@ -278,7 +354,7 @@
                     <span class="di ind"><span class="str">"test_accuracy"</span><span class="pun">:</span> <span class="str">"77.22%"</span><span class="pun">,</span></span>
                     <span class="di ind"><span class="str">"macro_f1"</span><span class="pun">:</span> <span class="str">"0.7719"</span><span class="pun">,</span></span>
                     <span class="di ind"><span class="str">"best_class"</span><span class="pun">:</span> <span class="str">"Automobile (F1: 0.8972)"</span><span class="pun">,</span></span>
-                    <span class="di ind"><span class="str">"architecture"</span><span class="pun">:</span> <span class="str">"Custom CNN with BatchNorm & Dropout"</span></span>
+                    <span class="di ind"><span class="str">"architecture"</span><span class="pun">:</span> <span class="str">"Custom CNN with BatchNorm &amp; Dropout"</span></span>
                     <span class="di"><span class="pun">}</span></span>
                 </div>
             </div>
@@ -287,7 +363,7 @@
                 <div class="shots">
                     <div class="shot">
                         <div class="shot-img-wrap"><img src="images/cifar_cnn/training_curves.png" alt="Training Curves"></div>
-                        <div class="shot-cap"><span class="shot-name">training_curves.png</span><span class="shot-txt">Training & validation accuracy/loss curves.</span></div>
+                        <div class="shot-cap"><span class="shot-name">training_curves.png</span><span class="shot-txt">Training &amp; validation accuracy/loss curves.</span></div>
                     </div>
                     <div class="shot">
                         <div class="shot-img-wrap"><img src="images/cifar_cnn/confusion_matrix.png" alt="Confusion Matrix"></div>
@@ -299,8 +375,8 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/cifar10-cnn-pytorch" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/cifar10-cnn-pytorch-optuna" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
@@ -309,12 +385,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 5: Customer Churn Prediction -->
+    <!-- PROJECT 06: Customer Churn Prediction -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_05</span>
+                <span class="pj-num">⭐ project_06</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Customer Churn Prediction<span class="pj-ext">.py</span></h2>
@@ -360,12 +436,12 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec" style="display:flex; gap:10px; flex-wrap:wrap;">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/Customer-Churn-Prediction" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/Customer-Churn-Prediction" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
-                <a href="https://athars-customer-churn-prediction.streamlit.app/" target="_blank" class="btn btn-streamlit">
+                <a href="https://athars-customer-churn-prediction.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-streamlit">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                         <path d="M2 17l10 5 10-5"/>
@@ -378,12 +454,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 6: Customer Order SQL Project -->
+    <!-- PROJECT 07: Customer Order SQL Project -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_06</span>
+                <span class="pj-num">⭐ project_07</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Customer Order SQL Project<span class="pj-ext">.sql</span></h2>
@@ -429,8 +505,8 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/Customer-Order-SQL-Project" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/Customer-Order-SQL-Project" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
@@ -439,12 +515,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 7: House Price Prediction -->
+    <!-- PROJECT 08: House Price Prediction -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_07</span>
+                <span class="pj-num">⭐ project_08</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">House Price Prediction<span class="pj-ext">.py</span></h2>
@@ -488,12 +564,12 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec" style="display:flex; gap:10px; flex-wrap:wrap;">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/house_price_prediction" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/house_price_prediction" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
-                <a href="https://athars-house-price-prediction.streamlit.app/" target="_blank" class="btn btn-streamlit">
+                <a href="https://athars-house-price-prediction.streamlit.app/" target="_blank" rel="noopener noreferrer" class="btn btn-streamlit">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="15" height="15">
                         <path d="M12 2L2 7l10 5 10-5-10-5z"/>
                         <path d="M2 17l10 5 10-5"/>
@@ -506,12 +582,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 8: Titanic Comparative Study -->
+    <!-- PROJECT 09: Titanic Comparative Study -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_08</span>
+                <span class="pj-num">⭐ project_09</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Titanic: Comparative Classification Study<span class="pj-ext">.py</span></h2>
@@ -544,7 +620,7 @@
                 <div class="shots">
                     <div class="shot">
                         <div class="shot-img-wrap"><img src="images/titanic_compare/Screenshot 2026-07-23 191219.png" alt="Model Comparison"></div>
-                        <div class="shot-cap"><span class="shot-name">model_comparison.png</span><span class="shot-txt">5 models compared side-by-side.</span></div>
+                        <div class="shot-cap"><span class="shot-name">model_comparison.png</span><span class="shot-txt">4 models compared side-by-side.</span></div>
                     </div>
                     <div class="shot">
                         <div class="shot-img-wrap"><img src="images/titanic_compare/confusion_matrix_logistic.png" alt="Confusion Matrix"></div>
@@ -556,8 +632,8 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/titanic-survival-model-comparison" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/titanic-survival-model-comparison" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
@@ -566,12 +642,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 9: Retail Sales Data Analysis -->
+    <!-- PROJECT 10: Retail Sales Data Analysis -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_09</span>
+                <span class="pj-num">⭐ project_10</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Retail Sales Data Analysis<span class="pj-ext">.py</span></h2>
@@ -594,9 +670,9 @@
                 <div class="dict-block">
                     <span class="di"><span class="attr">insights</span><span class="pun"> = {</span></span>
                     <span class="di ind"><span class="str">"most_profitable"</span><span class="pun">:</span> <span class="str">"Office Supplies category"</span><span class="pun">,</span></span>
-                    <span class="di ind"><span class="str">"discount_impact"</span><span class="pun">:</span> <span class="str">"High discounts (>30%) cause losses"</span><span class="pun">,</span></span>
+                    <span class="di ind"><span class="str">"discount_impact"</span><span class="pun">:</span> <span class="str">"High discounts (&gt;30%) cause losses"</span><span class="pun">,</span></span>
                     <span class="di ind"><span class="str">"top_market"</span><span class="pun">:</span> <span class="str">"Germany — top-performing market"</span><span class="pun">,</span></span>
-                    <span class="di ind"><span class="str">"premium_margins"</span><span class="pun">:</span> <span class="str">"Desk & Notebook sub-categories"</span></span>
+                    <span class="di ind"><span class="str">"premium_margins"</span><span class="pun">:</span> <span class="str">"Desk &amp; Notebook sub-categories"</span></span>
                     <span class="di"><span class="pun">}</span></span>
                 </div>
             </div>
@@ -617,8 +693,8 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/sales_analysis_using_python" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/sales_analysis_using_python" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
@@ -627,12 +703,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 10: Titanic Survival Prediction -->
+    <!-- PROJECT 11: Titanic Survival Prediction -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_10</span>
+                <span class="pj-num">⭐ project_11</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Titanic Survival Prediction<span class="pj-ext">.py</span></h2>
@@ -676,8 +752,8 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/Titanic-Survival-Prediction" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/Titanic-Survival-Prediction" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
@@ -686,12 +762,12 @@
     </div>
 
     <!-- ============================================ -->
-    <!-- PROJECT 11: Customer Segmentation K-Means -->
+    <!-- PROJECT 12: Customer Segmentation K-Means -->
     <!-- ============================================ -->
     <div class="pj-card" style="margin-bottom:18px;">
         <div class="pj-top">
             <div class="pj-meta">
-                <span class="pj-num">⭐ project_11</span>
+                <span class="pj-num">⭐ project_12</span>
                 <span class="pj-badge">complete</span>
             </div>
             <h2 class="pj-title">Customer Segmentation using K-Means<span class="pj-ext">.py</span></h2>
@@ -736,8 +812,8 @@
                     </div>
                 </div>
             </div>
-            <div class="pj-sec">
-                <a href="https://github.com/ATHAR-HUSSAIN-2910/customer_segmentation_project" target="_blank" class="gh-btn">
+            <div class="pj-sec pj-links">
+                <a href="https://github.com/ATHAR-HUSSAIN-2910/customer_segmentation_project" target="_blank" rel="noopener noreferrer" class="gh-btn">
                     <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
                     view full project on github →
                 </a>
@@ -750,33 +826,8 @@
 
 <footer>
     <span><span class="fp">~$</span> athar-hussain</span>
-    <span class="fr">© 2026 · data scientist</span>
+    <span class="fr">© 2026 · ai engineer</span>
 </footer>
-
-<script>
-function toggleMenu() {
-    var menu = document.getElementById('nav-menu');
-    if (menu.classList.contains('open')) {
-        menu.classList.remove('open');
-    } else {
-        menu.classList.add('open');
-    }
-}
-
-document.getElementById('menu-btn').addEventListener('click', function(e) {
-    e.stopPropagation();
-    toggleMenu();
-});
-
-// Close menu when clicking outside
-document.addEventListener('click', function(e) {
-    var menu = document.getElementById('nav-menu');
-    var btn = document.getElementById('menu-btn');
-    if (!menu.contains(e.target) && !btn.contains(e.target) && menu.classList.contains('open')) {
-        menu.classList.remove('open');
-    }
-});
-</script>
 
 </body>
 </html>

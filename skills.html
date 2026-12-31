@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skills | Athar Hussain</title>
+    <meta name="description" content="Skills and expertise — Python, SQL, machine learning, deep learning, RAG, LangGraph multi-agent systems, evaluation, observability and deployment.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500&family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -16,14 +17,11 @@
         <span class="nav-prompt">~$</span>
         <a href="index.html" class="nav-logo">athar-hussain</a>
     </div>
-    <ul>
+    <ul id="nav-menu">
         <li><a href="index.html">home</a></li>
         <li><a href="skills.html" class="active">skills</a></li>
         <li><a href="projects.html">projects</a></li>
     </ul>
-    <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-    </button>
 </nav>
 
 <main>
@@ -32,7 +30,7 @@
     <!-- PAGE HEADER -->
     <div class="ph" style="margin-bottom:40px;">
         <p class="ph-pre"><span class="kw">import</span> skills <span class="kw">from</span> <span class="str">'./athar-hussain'</span></p>
-        <h1 class="ph-title">Skills & Expertise</h1>
+        <h1 class="ph-title">Skills &amp; Expertise</h1>
         <p class="ph-sub">Technologies, algorithms, and concepts I've learned and applied through hands-on projects.</p>
     </div>
 
@@ -44,15 +42,16 @@
             <span class="skill-level">core language</span>
         </div>
         <div class="skill-topics">
-            <span class="topic-tag">Data Types & Structures</span>
-            <span class="topic-tag">Functions & Lambda</span>
-            <span class="topic-tag">OOPs (Classes & Objects)</span>
+            <span class="topic-tag">Data Types &amp; Structures</span>
+            <span class="topic-tag">Functions &amp; Lambda</span>
+            <span class="topic-tag">OOPs (Classes &amp; Objects)</span>
             <span class="topic-tag">File Handling</span>
             <span class="topic-tag">Exception Handling</span>
             <span class="topic-tag">List Comprehensions</span>
-            <span class="topic-tag">Modules & Packages</span>
-            <span class="topic-tag">Iterators & Generators</span>
+            <span class="topic-tag">Modules &amp; Packages</span>
+            <span class="topic-tag">Iterators &amp; Generators</span>
             <span class="topic-tag">Decorators</span>
+            <span class="topic-tag">Context Managers</span>
             <span class="topic-tag">Virtual Environments</span>
         </div>
     </div>
@@ -61,17 +60,17 @@
     <div class="skill-block">
         <div class="skill-header">
             <span class="skill-icon">🗄️</span>
-            <span class="skill-name">SQL & Databases</span>
+            <span class="skill-name">SQL &amp; Databases</span>
             <span class="skill-level">data storage</span>
         </div>
         <div class="skill-topics">
-            <span class="topic-tag">SELECT & Filtering</span>
+            <span class="topic-tag">SELECT &amp; Filtering</span>
             <span class="topic-tag">JOINs (INNER, LEFT, RIGHT, FULL)</span>
             <span class="topic-tag">Aggregations (SUM, AVG, COUNT)</span>
-            <span class="topic-tag">GROUP BY & HAVING</span>
-            <span class="topic-tag">Subqueries & CTEs</span>
+            <span class="topic-tag">GROUP BY &amp; HAVING</span>
+            <span class="topic-tag">Subqueries &amp; CTEs</span>
             <span class="topic-tag">Window Functions</span>
-            <span class="topic-tag">Indexes & Performance</span>
+            <span class="topic-tag">Indexes &amp; Performance</span>
             <span class="topic-tag">Data Cleaning with SQL</span>
             <span class="topic-tag highlight-tag">PostgreSQL</span>
             <span class="topic-tag highlight-tag">Supabase</span>
@@ -87,18 +86,18 @@
             <span class="skill-name">Python Libraries</span>
             <span class="skill-level">data science stack</span>
         </div>
-        
+
         <!-- Pandas -->
         <div class="sub-skill">
             <span class="sub-name">Pandas</span>
             <div class="skill-topics">
-                <span class="topic-tag">DataFrames & Series</span>
+                <span class="topic-tag">DataFrames &amp; Series</span>
                 <span class="topic-tag">Data Cleaning</span>
-                <span class="topic-tag">groupby & aggregation</span>
+                <span class="topic-tag">groupby &amp; aggregation</span>
                 <span class="topic-tag">merge, join, concat</span>
                 <span class="topic-tag">Pivot Tables</span>
                 <span class="topic-tag">Handling Missing Values</span>
-                <span class="topic-tag">Apply & Map functions</span>
+                <span class="topic-tag">Apply &amp; Map functions</span>
                 <span class="topic-tag">DateTime operations</span>
             </div>
         </div>
@@ -116,25 +115,50 @@
             </div>
         </div>
 
+        <!-- SciPy -->
+        <div class="sub-skill">
+            <span class="sub-name">SciPy</span>
+            <div class="skill-topics">
+                <span class="topic-tag highlight-tag">Statistical Tests (ttest, chi2)</span>
+                <span class="topic-tag highlight-tag">Pearson &amp; Spearman Correlation</span>
+                <span class="topic-tag">p-values &amp; Significance</span>
+                <span class="topic-tag">Distribution Fitting</span>
+            </div>
+        </div>
+
         <!-- Matplotlib & Seaborn -->
         <div class="sub-skill">
-            <span class="sub-name">Matplotlib & Seaborn</span>
+            <span class="sub-name">Matplotlib &amp; Seaborn</span>
             <div class="skill-topics">
-                <span class="topic-tag">Line & Bar Charts</span>
-                <span class="topic-tag">Scatter Plots & Histograms</span>
-                <span class="topic-tag">Heatmaps & Pair Plots</span>
-                <span class="topic-tag">Box & Violin Plots</span>
-                <span class="topic-tag">Subplots & Custom Styling</span>
+                <span class="topic-tag">Line &amp; Bar Charts</span>
+                <span class="topic-tag">Scatter Plots &amp; Histograms</span>
+                <span class="topic-tag">Heatmaps &amp; Pair Plots</span>
+                <span class="topic-tag">Box &amp; Violin Plots</span>
+                <span class="topic-tag">Subplots &amp; Custom Styling</span>
+            </div>
+        </div>
+
+        <!-- Plotly -->
+        <div class="sub-skill">
+            <span class="sub-name">Plotly</span>
+            <div class="skill-topics">
+                <span class="topic-tag highlight-tag">Interactive Charts</span>
+                <span class="topic-tag highlight-tag">Plotly Express</span>
+                <span class="topic-tag">Hover &amp; Zoom Interactions</span>
+                <span class="topic-tag">Chart Serialization for Reports</span>
             </div>
         </div>
 
         <!-- Advanced Libraries -->
         <div class="sub-skill">
-            <span class="sub-name">Validation & Utilities</span>
+            <span class="sub-name">Validation &amp; Utilities</span>
             <div class="skill-topics">
                 <span class="topic-tag highlight-tag">Pydantic (Data Validation)</span>
+                <span class="topic-tag highlight-tag">Pydantic Settings</span>
+                <span class="topic-tag highlight-tag">ReportLab (PDF Reports)</span>
+                <span class="topic-tag highlight-tag">JSON Report Generation</span>
                 <span class="topic-tag highlight-tag">tenacity (Retry Logic)</span>
-                <span class="topic-tag">Joblib & Pickle</span>
+                <span class="topic-tag">Joblib &amp; Pickle</span>
                 <span class="topic-tag">Requests</span>
             </div>
         </div>
@@ -147,15 +171,15 @@
             <span class="skill-name">Deep Learning</span>
             <span class="skill-level">frameworks</span>
         </div>
-        
+
         <!-- PyTorch -->
         <div class="sub-skill">
             <span class="sub-name">PyTorch</span>
             <div class="skill-topics">
-                <span class="topic-tag accent-tag">Tensors & Operations</span>
-                <span class="topic-tag accent-tag">Custom Dataset & DataLoader</span>
+                <span class="topic-tag accent-tag">Tensors &amp; Operations</span>
+                <span class="topic-tag accent-tag">Custom Dataset &amp; DataLoader</span>
                 <span class="topic-tag accent-tag">nn.Module</span>
-                <span class="topic-tag accent-tag">Training & Validation Loops</span>
+                <span class="topic-tag accent-tag">Training &amp; Validation Loops</span>
                 <span class="topic-tag accent-tag">Loss Functions (BCEWithLogitsLoss, CrossEntropyLoss)</span>
                 <span class="topic-tag accent-tag">Optimizers (Adam, AdamW)</span>
                 <span class="topic-tag accent-tag">Model Serialization (state_dict)</span>
@@ -170,59 +194,13 @@
         <div class="sub-skill">
             <span class="sub-name">Neural Network Architectures</span>
             <div class="skill-topics">
-                <span class="topic-tag accent-tag highlight-tag">Conv2D & MaxPool2D</span>
-                <span class="topic-tag accent-tag">Kernels, Padding & Stride</span>
+                <span class="topic-tag accent-tag highlight-tag">Conv2D &amp; MaxPool2D</span>
+                <span class="topic-tag accent-tag">Kernels, Padding &amp; Stride</span>
                 <span class="topic-tag accent-tag">Data Augmentation</span>
                 <span class="topic-tag accent-tag">Feed-Forward Networks (ANNs)</span>
                 <span class="topic-tag accent-tag">Threshold Optimization</span>
                 <span class="topic-tag accent-tag">Leakage-Safe Preprocessing</span>
             </div>
-        </div>
-    </div>
-
-    <!-- ============ AI AGENTS & ORCHESTRATION ============ -->
-    <div class="skill-block">
-        <div class="skill-header">
-            <span class="skill-icon">🕸️</span>
-            <span class="skill-name">AI Agents & Orchestration</span>
-            <span class="skill-level">advanced AI</span>
-        </div>
-        <div class="skill-topics">
-            <span class="topic-tag highlight-tag">LangGraph</span>
-            <span class="topic-tag highlight-tag">LangChain</span>
-            <span class="topic-tag concept-tag">Stateful Workflows</span>
-            <span class="topic-tag concept-tag">Conditional Routing</span>
-            <span class="topic-tag concept-tag">Graph State Schemas</span>
-            <span class="topic-tag concept-tag">LLM Intent Classification</span>
-            <span class="topic-tag concept-tag">Tool Calling (Function Execution)</span>
-            <span class="topic-tag concept-tag">PostgreSQL Checkpointer</span>
-            <span class="topic-tag concept-tag">Conversation Memory & Persistence</span>
-            <span class="topic-tag concept-tag">Human-in-the-Loop Escalation</span>
-            <span class="topic-tag concept-tag">Retry Logic & Exponential Backoff</span>
-        </div>
-    </div>
-
-    <!-- ============ RETRIEVAL-AUGMENTED GENERATION ============ -->
-    <div class="skill-block">
-        <div class="skill-header">
-            <span class="skill-icon">🔍</span>
-            <span class="skill-name">Retrieval-Augmented Generation (RAG)</span>
-            <span class="skill-level">AI engineering</span>
-        </div>
-        <div class="skill-topics">
-            <span class="topic-tag concept-tag">Document Loading & Processing</span>
-            <span class="topic-tag concept-tag">Structure-Aware Chunking</span>
-            <span class="topic-tag concept-tag">Sentence Transformers (all-MiniLM-L6-v2)</span>
-            <span class="topic-tag concept-tag">FAISS Vector Database</span>
-            <span class="topic-tag concept-tag">Semantic Similarity Search</span>
-            <span class="topic-tag concept-tag">Context Building</span>
-            <span class="topic-tag concept-tag">Conversational Question Rewriting</span>
-            <span class="topic-tag concept-tag">Follow-up Question Understanding</span>
-            <span class="topic-tag concept-tag">Grounded Response Generation</span>
-            <span class="topic-tag concept-tag">Source Topic Attribution</span>
-            <span class="topic-tag concept-tag highlight-tag">RAG Relevance Thresholds</span>
-            <span class="topic-tag concept-tag highlight-tag">Hallucination Prevention</span>
-            <span class="topic-tag concept-tag">Groq LLM Integration</span>
         </div>
     </div>
 
@@ -233,13 +211,13 @@
             <span class="skill-name">Machine Learning</span>
             <span class="skill-level">algorithms</span>
         </div>
-        
+
         <!-- Supervised - Regression & Classification -->
         <div class="sub-skill">
             <span class="sub-name">Supervised Learning</span>
             <div class="skill-topics">
                 <span class="topic-tag accent-tag">Linear Regression</span>
-                <span class="topic-tag accent-tag">Ridge, Lasso & Elastic Net</span>
+                <span class="topic-tag accent-tag">Ridge, Lasso &amp; Elastic Net</span>
                 <span class="topic-tag accent-tag">Logistic Regression</span>
                 <span class="topic-tag accent-tag">Decision Trees</span>
             </div>
@@ -268,26 +246,121 @@
         </div>
     </div>
 
-    <!-- ============ ML CONCEPTS ============ -->
+    <!-- ============ STATISTICS & DATA ANALYSIS ============ -->
     <div class="skill-block">
         <div class="skill-header">
             <span class="skill-icon">📊</span>
-            <span class="skill-name">ML Concepts & Techniques</span>
+            <span class="skill-name">Statistics &amp; Data Analysis</span>
+            <span class="skill-level">analytics core</span>
+        </div>
+        <div class="skill-topics">
+            <span class="topic-tag highlight-tag">Descriptive Statistics (mean, median, std, quantiles)</span>
+            <span class="topic-tag highlight-tag">Correlation Analysis (Pearson, Spearman)</span>
+            <span class="topic-tag highlight-tag">Hypothesis Testing (t-test, p-values)</span>
+            <span class="topic-tag highlight-tag">Categorical Analysis</span>
+            <span class="topic-tag highlight-tag">Trend Analysis</span>
+            <span class="topic-tag concept-tag">Data Profiling (shape, dtypes, uniqueness)</span>
+            <span class="topic-tag concept-tag">Data Quality Assessment (missing, duplicates, constants)</span>
+            <span class="topic-tag concept-tag">Automated EDA</span>
+            <span class="topic-tag concept-tag">Distribution Analysis</span>
+            <span class="topic-tag concept-tag">Skewness &amp; Kurtosis</span>
+            <span class="topic-tag concept-tag">Outlier Detection (IQR, z-score)</span>
+            <span class="topic-tag concept-tag">Business Rule Validation</span>
+        </div>
+    </div>
+
+    <!-- ============ AI AGENTS & MULTI-AGENT ORCHESTRATION ============ -->
+    <div class="skill-block">
+        <div class="skill-header">
+            <span class="skill-icon">🕸️</span>
+            <span class="skill-name">AI Agents &amp; Multi-Agent Orchestration</span>
+            <span class="skill-level">advanced AI</span>
+        </div>
+        <div class="skill-topics">
+            <span class="topic-tag highlight-tag">LangGraph</span>
+            <span class="topic-tag highlight-tag">LangChain</span>
+            <span class="topic-tag highlight-tag">Multi-Agent Supervisor Architecture</span>
+            <span class="topic-tag highlight-tag">Specialist Agent Coordination</span>
+            <span class="topic-tag concept-tag">Stateful Workflows</span>
+            <span class="topic-tag concept-tag">Conditional Routing</span>
+            <span class="topic-tag concept-tag">Graph State Schemas</span>
+            <span class="topic-tag concept-tag">Shared State Management</span>
+            <span class="topic-tag concept-tag">LLM Intent Classification</span>
+            <span class="topic-tag concept-tag">Tool Calling (Function Execution)</span>
+            <span class="topic-tag concept-tag">PostgreSQL Checkpointer</span>
+            <span class="topic-tag concept-tag">Conversation Memory &amp; Persistence</span>
+            <span class="topic-tag concept-tag">Human-in-the-Loop Escalation</span>
+            <span class="topic-tag concept-tag">Retry Logic &amp; Exponential Backoff</span>
+            <span class="topic-tag concept-tag">Structured Outputs (Pydantic)</span>
+        </div>
+    </div>
+
+    <!-- ============ RETRIEVAL-AUGMENTED GENERATION ============ -->
+    <div class="skill-block">
+        <div class="skill-header">
+            <span class="skill-icon">🔍</span>
+            <span class="skill-name">Retrieval-Augmented Generation (RAG)</span>
+            <span class="skill-level">AI engineering</span>
+        </div>
+        <div class="skill-topics">
+            <span class="topic-tag concept-tag">Document Loading &amp; Processing</span>
+            <span class="topic-tag concept-tag">Structure-Aware Chunking</span>
+            <span class="topic-tag concept-tag">Sentence Transformers (all-MiniLM-L6-v2)</span>
+            <span class="topic-tag concept-tag">FAISS Vector Database</span>
+            <span class="topic-tag concept-tag">Semantic Similarity Search</span>
+            <span class="topic-tag concept-tag">Context Building</span>
+            <span class="topic-tag concept-tag">Conversational Question Rewriting</span>
+            <span class="topic-tag concept-tag">Follow-up Question Understanding</span>
+            <span class="topic-tag concept-tag">Grounded Response Generation</span>
+            <span class="topic-tag concept-tag">Source Topic Attribution</span>
+            <span class="topic-tag concept-tag highlight-tag">RAG Relevance Thresholds</span>
+            <span class="topic-tag concept-tag highlight-tag">Hallucination Prevention</span>
+            <span class="topic-tag concept-tag">Groq LLM Integration</span>
+        </div>
+    </div>
+
+    <!-- ============ EVALUATION & OBSERVABILITY ============ -->
+    <div class="skill-block">
+        <div class="skill-header">
+            <span class="skill-icon">🔬</span>
+            <span class="skill-name">Evaluation &amp; Observability</span>
+            <span class="skill-level">LLM system quality</span>
+        </div>
+        <div class="skill-topics">
+            <span class="topic-tag highlight-tag">LangSmith Tracing</span>
+            <span class="topic-tag highlight-tag">LLM-as-a-Judge (Gemini)</span>
+            <span class="topic-tag highlight-tag">Component Evaluation</span>
+            <span class="topic-tag highlight-tag">Supervisor Routing Evaluation</span>
+            <span class="topic-tag highlight-tag">Exact-Match Accuracy</span>
+            <span class="topic-tag highlight-tag">Micro Precision / Recall / F1</span>
+            <span class="topic-tag concept-tag">Rubric Design (correctness, relevance, grounding, completeness, actionability)</span>
+            <span class="topic-tag concept-tag">Pytest Test Suites</span>
+            <span class="topic-tag concept-tag">Error Analysis</span>
+            <span class="topic-tag concept-tag">Execution Time &amp; Token Usage Tracking</span>
+            <span class="topic-tag concept-tag">Evaluation Report Generation (JSON + Markdown)</span>
+        </div>
+    </div>
+
+    <!-- ============ ML CONCEPTS ============ -->
+    <div class="skill-block">
+        <div class="skill-header">
+            <span class="skill-icon">📐</span>
+            <span class="skill-name">ML Concepts &amp; Techniques</span>
             <span class="skill-level">core knowledge</span>
         </div>
         <div class="skill-topics">
-            <span class="topic-tag concept-tag">Statistics & Probability</span>
+            <span class="topic-tag concept-tag">Statistics &amp; Probability</span>
             <span class="topic-tag concept-tag">Feature Engineering</span>
             <span class="topic-tag concept-tag">Feature Scaling (StandardScaler, MinMaxScaler)</span>
             <span class="topic-tag concept-tag">Encoding (One-Hot, Label, Ordinal)</span>
             <span class="topic-tag concept-tag">Hyperparameter Tuning (GridSearchCV, Optuna)</span>
             <span class="topic-tag concept-tag">Cross-Validation (K-Fold)</span>
             <span class="topic-tag concept-tag">Bias-Variance Tradeoff</span>
-            <span class="topic-tag concept-tag">Overfitting & Underfitting</span>
+            <span class="topic-tag concept-tag">Overfitting &amp; Underfitting</span>
             <span class="topic-tag concept-tag">Evaluation Metrics (R², MAE, RMSE, Accuracy, F1, ROC-AUC)</span>
-            <span class="topic-tag concept-tag">Pipelines & ColumnTransformer</span>
+            <span class="topic-tag concept-tag">Pipelines &amp; ColumnTransformer</span>
             <span class="topic-tag concept-tag">Outlier Detection (IQR Method)</span>
-            <span class="topic-tag concept-tag">EDA & Data Visualization</span>
+            <span class="topic-tag concept-tag">EDA &amp; Data Visualization</span>
             <span class="topic-tag concept-tag">Data Leakage Prevention</span>
             <span class="topic-tag concept-tag">SHAP Explainability</span>
         </div>
@@ -297,13 +370,18 @@
     <div class="skill-block">
         <div class="skill-header">
             <span class="skill-icon">🚀</span>
-            <span class="skill-name">Deployment & Tools</span>
-            <span class="skill-level">additional</span>
+            <span class="skill-name">Deployment &amp; Tools</span>
+            <span class="skill-level">production</span>
         </div>
         <div class="skill-topics">
+            <span class="topic-tag highlight-tag">FastAPI</span>
+            <span class="topic-tag highlight-tag">Uvicorn</span>
+            <span class="topic-tag highlight-tag">Docker</span>
+            <span class="topic-tag highlight-tag">Docker Compose</span>
+            <span class="topic-tag highlight-tag">Render</span>
             <span class="topic-tag">Streamlit</span>
             <span class="topic-tag">Streamlit Community Cloud</span>
-            <span class="topic-tag">Git & GitHub</span>
+            <span class="topic-tag">Git &amp; GitHub</span>
             <span class="topic-tag">Jupyter Notebook</span>
             <span class="topic-tag">VS Code</span>
             <span class="topic-tag">Google Colab</span>
@@ -317,13 +395,8 @@
 
 <footer>
     <span><span class="fp">~$</span> athar-hussain</span>
-    <span class="fr">© 2026 · data scientist</span>
+    <span class="fr">© 2026 · ai engineer</span>
 </footer>
 
-<script>
-function toggleMenu() {
-    document.querySelector('nav ul').classList.toggle('open');
-}
-</script>
 </body>
 </html>

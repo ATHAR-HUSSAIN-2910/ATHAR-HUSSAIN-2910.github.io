@@ -280,6 +280,18 @@ nav ul li a.active {
 }
 .btn-out:hover { background: #1440A0; border-color: #1440A0; color: #fff; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(26,86,196,0.25); }
 
+.btn-ghost {
+    background: var(--bg-card);
+    color: var(--text-2);
+    border-color: var(--border-s);
+}
+.btn-ghost:hover {
+    background: var(--bg-2);
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-1px);
+}
+
 /* ── STREAMLIT BUTTON ───────────────────────────────────── */
 .btn-streamlit {
     background: var(--streamlit);
@@ -672,9 +684,9 @@ nav ul li a.active {
 .pj-meta {
     display:flex; align-items:center; gap:9px; margin-bottom:10px;
 }
-.pj-num { 
-    font-size:0.85rem; 
-    color:var(--accent); 
+.pj-num {
+    font-size:0.85rem;
+    color:var(--accent);
     letter-spacing:.08em;
     font-weight: 700;
     background: rgba(91,23,184,0.08);
@@ -715,6 +727,11 @@ nav ul li a.active {
     line-height:1.82; font-weight:400;
 }
 .pj-sec > p strong { color: var(--text); font-weight: 600; }
+.pj-links {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
 .dict-block {
     background: var(--bg-2);
     border: 1px solid var(--border);
@@ -816,8 +833,6 @@ footer {
 /* ─══════════════════════════════════════════════════─ */
 
 /* ── MOBILE (max-width: 740px) ──────────────────────────── */
-/* BIGGER NAVIGATION AND PROJECT NUMBERS */
-
 @media (max-width: 740px) {
     /* ── NAV: ALWAYS VISIBLE, BIGGER ── */
     nav {
@@ -829,7 +844,7 @@ footer {
         background: rgba(244,242,238,0.98);
         border-bottom: 2px solid var(--border-s);
     }
-    
+
     nav ul {
         display: flex !important;
         gap: 6px;
@@ -840,7 +855,7 @@ footer {
         background: rgba(244,242,238,0.98);
         flex-wrap: wrap;
     }
-    
+
     nav ul li a {
         font-size: 1.1rem;
         font-weight: 700;
@@ -850,395 +865,191 @@ footer {
         letter-spacing: 0.03em;
         background: rgba(244,242,238,0.5);
     }
-    
+
     nav ul li a:hover {
         background: var(--bg-2);
     }
-    
+
     nav ul li a.active {
         background: rgba(91,23,184,0.15);
         border-color: rgba(91,23,184,0.4);
         font-weight: 800;
         color: var(--accent);
     }
-    
+
     .nav-logo {
         font-size: 1.1rem;
         font-weight: 800;
     }
-    
+
     .nav-prompt {
         font-size: 0.9rem;
     }
-    
+
     .nav-brand {
         width: 100%;
         justify-content: center;
         padding: 10px 0 6px 0;
     }
-    
+
     /* ── Container ── */
     .container {
         padding: 20px 14px 40px;
     }
-    
+
     /* ── Hero Section ── */
     .hero-split {
         display: flex;
         flex-direction: column-reverse;
         gap: 18px;
     }
-    
+
     .hero-text {
         width: 100%;
     }
-    
+
     .code-card {
         width: 100%;
         margin-bottom: 0;
     }
-    
+
     .cc-body {
         font-size: 0.68rem;
         padding: 10px 0;
     }
-    
+
     .ln-num {
         width: 24px;
         padding-right: 10px;
         font-size: 0.6rem;
     }
-    
+
     .cl {
         padding: 0 8px 0 0;
         white-space: nowrap;
         overflow: hidden;
         font-size: 0.65rem;
     }
-    
+
     .cl.i1 > *:not(.ln-num):first-of-type { margin-left: 12px; }
     .cl.i2 > *:not(.ln-num):first-of-type { margin-left: 24px; }
     .cl.i3 > *:not(.ln-num):first-of-type { margin-left: 36px; }
-    
+
     .h-name {
         font-size: 1.8rem;
         margin-bottom: 10px;
     }
-    
+
     .h-greeting {
         font-size: 0.7rem;
     }
-    
+
     .typing-wrapper {
         font-size: 0.85rem;
         min-height: 24px;
     }
-    
+
     .h-desc {
         font-size: 0.82rem;
         line-height: 1.7;
         margin-bottom: 18px;
     }
-    
+
     .hero-intro {
         font-size: 0.7rem;
         margin-bottom: 14px;
     }
-    
+
     .h-actions {
         flex-direction: column;
         gap: 8px;
     }
-    
+
     .btn {
         justify-content: center;
         font-size: 0.75rem;
         padding: 8px 14px;
         width: 100%;
     }
-    
-    /* ── Resume Section ── */
-    .resume-card {
-        padding: 16px 18px;
-    }
-    
-    .resume-content {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 14px;
-    }
-    
-    .resume-left {
-        flex-wrap: wrap;
-        gap: 12px;
-    }
-    
-    .resume-icon-wrap {
-        font-size: 1.6rem;
-    }
-    
-    .resume-title {
-        font-size: 0.95rem;
-    }
-    
-    .resume-desc {
-        font-size: 0.78rem;
-    }
-    
-    .btn-resume {
-        justify-content: center;
-        width: 100%;
-        padding: 10px 16px;
-        font-size: 0.8rem;
-    }
-    
-    /* ── About Section ── */
-    .about-full {
-        padding: 16px 14px;
-    }
-    
-    .about-full p {
-        font-size: 0.85rem;
-        line-height: 1.8;
-        margin-bottom: 12px;
-    }
-    
-    /* ── Stat Row ── */
-    .stat-row {
-        flex-direction: column;
-        gap: 8px;
-    }
-    
-    .stat-item {
-        min-width: unset;
-        padding: 12px 14px;
-    }
-    
-    .s-key {
-        font-size: 0.65rem;
-    }
-    
-    .s-val {
-        font-size: 0.8rem;
-    }
-    
-    /* ── Contact Section ── */
-    .term-body {
-        padding: 14px 14px;
-    }
-    
-    .t-out {
-        margin: 8px 0 12px 8px;
-    }
-    
-    .t-link {
-        flex-wrap: wrap;
-        gap: 4px;
-        padding: 8px 10px;
-        font-size: 0.78rem;
-    }
-    
-    .tl {
-        min-width: unset;
-        font-size: 0.75rem;
-    }
-    
-    .tv {
-        word-break: break-all;
-        font-size: 0.72rem;
-    }
-    
-    .t-icon {
-        width: 28px;
-        height: 28px;
-    }
-    
-    .t-icon svg {
-        width: 14px;
-        height: 14px;
-    }
-    
-    .t-row {
-        font-size: 0.78rem;
-    }
-    
-    .term-title {
-        font-size: 0.65rem;
-    }
-    
-    /* ── Explore Section ── */
-    .ex-row {
-        grid-template-columns: 1fr;
-        gap: 10px;
-    }
-    
-    .ex-card {
-        padding: 16px 18px;
-    }
-    
-    .ec-t {
-        font-size: 0.85rem;
-    }
-    
-    .ec-d {
-        font-size: 0.78rem;
-    }
-    
-    /* ── Section Headers ── */
-    .sh {
-        margin-bottom: 14px;
-        padding-bottom: 6px;
-    }
-    
-    .sh-tag {
-        font-size: 0.68rem;
-    }
-    
-    /* ── Footer ── */
-    footer {
-        flex-direction: column;
-        gap: 4px;
-        text-align: center;
-        padding: 12px 16px;
-        font-size: 0.7rem;
-    }
-    
-    /* ── Skills Page ── */
-    .skill-block {
-        padding: 16px 14px;
-        margin-bottom: 12px;
-    }
-    
-    .skill-header {
-        flex-wrap: wrap;
-        gap: 6px;
-        margin-bottom: 12px;
-        padding-bottom: 8px;
-    }
-    
-    .skill-name {
-        font-size: 0.9rem;
-    }
-    
-    .skill-level {
-        font-size: 0.6rem;
-        padding: 2px 8px;
-        margin-left: 0;
-    }
-    
-    .topic-tag {
-        font-size: 0.65rem;
-        padding: 4px 10px;
-    }
-    
-    .sub-skill {
-        padding-left: 4px;
-    }
-    
-    .sub-name {
-        font-size: 0.75rem;
-    }
-    
-    .ph-title {
-        font-size: 1.5rem;
-    }
-    
-    .ph-sub {
-        font-size: 0.85rem;
-    }
-    
-    .ph-pre {
-        font-size: 0.7rem;
-    }
-    
-    /* ── Projects Page ── */
-    .pj-top {
-        padding: 16px 14px 14px;
-    }
-    
-    .pj-body {
-        padding: 0 14px 18px;
-    }
-    
-    .pj-title {
-        font-size: 1.15rem;
-        margin-bottom: 10px;
-    }
-    
-    .pj-tag {
-        font-size: 0.62rem;
-        padding: 2px 8px;
-    }
-    
-    .pj-sec {
-        padding-top: 14px;
-    }
-    
-    .pj-sec-lbl {
-        font-size: 0.68rem;
-    }
-    
-    .pj-sec > p {
-        font-size: 0.82rem;
-        line-height: 1.7;
-    }
-    
-    .dict-block {
-        font-size: 0.7rem;
-        padding: 10px 12px;
-        line-height: 1.8;
-    }
-    
-    .di.ind {
-        padding-left: 12px;
-    }
-    
-    .gh-btn {
-        font-size: 0.72rem;
-        padding: 8px 14px;
-        width: 100%;
-        justify-content: center;
-    }
 
-    /* ── Streamlit Button Mobile ── */
-    .btn-streamlit {
-        font-size: 0.72rem;
-        padding: 8px 14px;
-        width: 100%;
-        justify-content: center;
-    }
-    
+    /* ── Resume Section ── */
+    .resume-card { padding: 16px 18px; }
+    .resume-content { flex-direction: column; align-items: stretch; gap: 14px; }
+    .resume-left { flex-wrap: wrap; gap: 12px; }
+    .resume-icon-wrap { font-size: 1.6rem; }
+    .resume-title { font-size: 0.95rem; }
+    .resume-desc { font-size: 0.78rem; }
+    .btn-resume { justify-content: center; width: 100%; padding: 10px 16px; font-size: 0.8rem; }
+
+    /* ── About Section ── */
+    .about-full { padding: 16px 14px; }
+    .about-full p { font-size: 0.85rem; line-height: 1.8; margin-bottom: 12px; }
+
+    /* ── Stat Row ── */
+    .stat-row { flex-direction: column; gap: 8px; }
+    .stat-item { min-width: unset; padding: 12px 14px; }
+    .s-key { font-size: 0.65rem; }
+    .s-val { font-size: 0.8rem; }
+
+    /* ── Contact Section ── */
+    .term-body { padding: 14px 14px; }
+    .t-out { margin: 8px 0 12px 8px; }
+    .t-link { flex-wrap: wrap; gap: 4px; padding: 8px 10px; font-size: 0.78rem; }
+    .tl { min-width: unset; font-size: 0.75rem; }
+    .tv { word-break: break-all; font-size: 0.72rem; }
+    .t-icon { width: 28px; height: 28px; }
+    .t-icon svg { width: 14px; height: 14px; }
+    .t-row { font-size: 0.78rem; }
+    .term-title { font-size: 0.65rem; }
+
+    /* ── Explore Section ── */
+    .ex-row { grid-template-columns: 1fr; gap: 10px; }
+    .ex-card { padding: 16px 18px; }
+    .ec-t { font-size: 0.85rem; }
+    .ec-d { font-size: 0.78rem; }
+
+    /* ── Section Headers ── */
+    .sh { margin-bottom: 14px; padding-bottom: 6px; }
+    .sh-tag { font-size: 0.68rem; }
+
+    /* ── Footer ── */
+    footer { flex-direction: column; gap: 4px; text-align: center; padding: 12px 16px; font-size: 0.7rem; }
+
+    /* ── Skills Page ── */
+    .skill-block { padding: 16px 14px; margin-bottom: 12px; }
+    .skill-header { flex-wrap: wrap; gap: 6px; margin-bottom: 12px; padding-bottom: 8px; }
+    .skill-name { font-size: 0.9rem; }
+    .skill-level { font-size: 0.6rem; padding: 2px 8px; margin-left: 0; }
+    .topic-tag { font-size: 0.65rem; padding: 4px 10px; }
+    .sub-skill { padding-left: 4px; }
+    .sub-name { font-size: 0.75rem; }
+    .ph-title { font-size: 1.5rem; }
+    .ph-sub { font-size: 0.85rem; }
+    .ph-pre { font-size: 0.7rem; }
+
+    /* ── Projects Page ── */
+    .pj-top { padding: 16px 14px 14px; }
+    .pj-body { padding: 0 14px 18px; }
+    .pj-title { font-size: 1.15rem; margin-bottom: 10px; }
+    .pj-tag { font-size: 0.62rem; padding: 2px 8px; }
+    .pj-sec { padding-top: 14px; }
+    .pj-sec-lbl { font-size: 0.68rem; }
+    .pj-sec > p { font-size: 0.82rem; line-height: 1.7; }
+    .dict-block { font-size: 0.7rem; padding: 10px 12px; line-height: 1.8; }
+    .di.ind { padding-left: 12px; }
+    .gh-btn { font-size: 0.72rem; padding: 8px 14px; width: 100%; justify-content: center; }
+    .btn-streamlit { font-size: 0.72rem; padding: 8px 14px; width: 100%; justify-content: center; }
+
     /* ── Project Images - Mobile ── */
-    .shots {
-        grid-template-columns: 1fr;
-        gap: 10px;
-    }
-    
-    .shot-img-wrap {
-        min-height: 120px;
-        max-height: 250px;
-    }
-    
-    .shot-img-wrap img {
-        max-height: 250px;
-    }
-    
-    .shot-cap {
-        padding: 6px 10px;
-    }
-    
-    .shot-name {
-        font-size: 0.65rem;
-    }
-    
-    .shot-txt {
-        font-size: 0.72rem;
-    }
-    
+    .shots { grid-template-columns: 1fr; gap: 10px; }
+    .shot-img-wrap { min-height: 120px; max-height: 250px; }
+    .shot-img-wrap img { max-height: 250px; }
+    .shot-cap { padding: 6px 10px; }
+    .shot-name { font-size: 0.65rem; }
+    .shot-txt { font-size: 0.72rem; }
+
     /* ── Page Header ── */
-    .ph {
-        margin-bottom: 20px !important;
-    }
+    .ph { margin-bottom: 20px !important; }
 
     /* ── PROJECT NUMBER - BIGGER ON MOBILE ── */
     .pj-num {
@@ -1253,242 +1064,84 @@ footer {
     }
 
     /* ── Project action buttons - stack vertically ── */
-    .pj-sec[style*="display:flex"] {
-        flex-direction: column !important;
-        gap: 8px !important;
-    }
-
-    .pj-sec[style*="display:flex"] .gh-btn,
-    .pj-sec[style*="display:flex"] .btn-streamlit {
-        width: 100% !important;
-        justify-content: center !important;
-    }
+    .pj-links { flex-direction: column; gap: 8px; }
+    .pj-links > a { width: 100% !important; justify-content: center !important; }
 }
 
 /* ── TABLET (741px - 1024px) ────────────────────────────── */
 @media (min-width: 741px) and (max-width: 1024px) {
-    /* ── NAV ── */
-    nav {
-        padding: 0 24px;
-    }
-    
-    nav ul li a {
-        font-size: 0.75rem;
-        padding: 4px 11px;
-    }
-    
-    .container {
-        padding: 36px 24px 60px;
-    }
-    
-    /* ── Hero ── */
-    .hero-split {
-        gap: 28px;
-    }
-    
-    .h-name {
-        font-size: 2.2rem;
-    }
-    
-    .cc-body {
-        font-size: 0.78rem;
-    }
-    
-    /* ── Stats ── */
-    .stat-row {
-        gap: 10px;
-    }
-    
-    .stat-item {
-        min-width: 140px;
-        padding: 14px 16px;
-    }
-    
-    /* ── Projects ── */
-    .shots {
-        grid-template-columns: repeat(2, 1fr);
-    }
-    
-    .shot-img-wrap {
-        max-height: 280px;
-    }
-    
-    .shot-img-wrap img {
-        max-height: 280px;
-    }
-    
-    /* ── Resume ── */
-    .resume-content {
-        gap: 16px;
-    }
-    
-    .btn-resume {
-        padding: 8px 18px;
-    }
-
-    /* ── Streamlit Button Tablet ── */
-    .btn-streamlit {
-        padding: 8px 14px;
-        font-size: 0.75rem;
-    }
+    nav { padding: 0 24px; }
+    nav ul li a { font-size: 0.75rem; padding: 4px 11px; }
+    .container { padding: 36px 24px 60px; }
+    .hero-split { gap: 28px; }
+    .h-name { font-size: 2.2rem; }
+    .cc-body { font-size: 0.78rem; }
+    .stat-row { gap: 10px; }
+    .stat-item { min-width: 140px; padding: 14px 16px; }
+    .shots { grid-template-columns: repeat(2, 1fr); }
+    .shot-img-wrap { max-height: 280px; }
+    .shot-img-wrap img { max-height: 280px; }
+    .resume-content { gap: 16px; }
+    .btn-resume { padding: 8px 18px; }
+    .btn-streamlit { padding: 8px 14px; font-size: 0.75rem; }
 }
 
 /* ── DESKTOP (1025px+) ── */
 @media (min-width: 1025px) {
-    /* ── Everything looks amazing ── */
-    .container {
-        padding: 52px 36px 80px;
-    }
-    
-    .hero-split {
-        grid-template-columns: 1fr 1fr;
-        gap: 44px;
-    }
-    
-    .code-card {
-        margin-bottom: 0;
-    }
-    
-    .h-name {
-        font-size: 2.5rem;
-    }
-    
-    /* Hover effects only on desktop */
-    .ex-card:hover {
-        transform: translateY(-2px);
-    }
-    
-    .btn:hover {
-        transform: translateY(-1px);
-    }
-    
-    .shot:hover .shot-img-wrap img {
-        transform: scale(1.02);
-    }
-    
-    .resume-card:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-    }
+    .container { padding: 52px 36px 80px; }
+    .hero-split { grid-template-columns: 1fr 1fr; gap: 44px; }
+    .code-card { margin-bottom: 0; }
+    .h-name { font-size: 2.5rem; }
 
-    .btn-streamlit:hover {
-        transform: translateY(-1px);
-    }
+    /* Hover effects only on desktop */
+    .ex-card:hover { transform: translateY(-2px); }
+    .btn:hover { transform: translateY(-1px); }
+    .shot:hover .shot-img-wrap img { transform: scale(1.02); }
+    .resume-card:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+    .btn-streamlit:hover { transform: translateY(-1px); }
 }
 
 /* ── VERY SMALL PHONES (max-width: 400px) ──────────────── */
 @media (max-width: 400px) {
-    .h-name {
-        font-size: 1.4rem;
-    }
-    
-    .cc-body {
-        font-size: 0.6rem;
-    }
-    
-    .ln-num {
-        width: 20px;
-        padding-right: 8px;
-        font-size: 0.55rem;
-    }
-    
-    .cl {
-        font-size: 0.6rem;
-    }
-    
+    .h-name { font-size: 1.4rem; }
+    .cc-body { font-size: 0.6rem; }
+    .ln-num { width: 20px; padding-right: 8px; font-size: 0.55rem; }
+    .cl { font-size: 0.6rem; }
     .cl.i1 > *:not(.ln-num):first-of-type { margin-left: 10px; }
     .cl.i2 > *:not(.ln-num):first-of-type { margin-left: 18px; }
     .cl.i3 > *:not(.ln-num):first-of-type { margin-left: 26px; }
-    
-    .typing-wrapper {
-        font-size: 0.78rem;
-    }
-    
-    .h-desc {
-        font-size: 0.78rem;
-    }
-    
-    .about-full p {
-        font-size: 0.8rem;
-    }
-    
-    .resume-title {
-        font-size: 0.85rem;
-    }
-    
-    .pj-title {
-        font-size: 1rem;
-    }
-    
-    .ph-title {
-        font-size: 1.2rem;
-    }
-    
-    nav ul li a {
-        font-size: 1rem;
-        padding: 8px 14px;
-    }
-    
-    .nav-logo {
-        font-size: 0.9rem;
-    }
-    
-    .shot-img-wrap {
-        min-height: 100px;
-        max-height: 200px;
-    }
-    
-    .shot-img-wrap img {
-        max-height: 200px;
-    }
-    
-    .pj-num {
-        font-size: 1rem !important;
-        padding: 3px 14px !important;
-    }
-
-    .btn-streamlit {
-        font-size: 0.68rem;
-        padding: 6px 12px;
-    }
+    .typing-wrapper { font-size: 0.78rem; }
+    .h-desc { font-size: 0.78rem; }
+    .about-full p { font-size: 0.8rem; }
+    .resume-title { font-size: 0.85rem; }
+    .pj-title { font-size: 1rem; }
+    .ph-title { font-size: 1.2rem; }
+    nav ul li a { font-size: 1rem; padding: 8px 14px; }
+    .nav-logo { font-size: 0.9rem; }
+    .shot-img-wrap { min-height: 100px; max-height: 200px; }
+    .shot-img-wrap img { max-height: 200px; }
+    .pj-num { font-size: 1rem !important; padding: 3px 14px !important; }
+    .btn-streamlit { font-size: 0.68rem; padding: 6px 12px; }
 }
 
 /* ── LARGE SCREENS (1440px+) ────────────────────────────── */
 @media (min-width: 1440px) {
-    .container {
-        max-width: 1100px;
-        padding: 60px 40px 80px;
+    .container { max-width: 1100px; padding: 60px 40px 80px; }
+    .h-name { font-size: 3rem; }
+    .cc-body { font-size: 0.95rem; }
+    .h-desc { font-size: 1.05rem; }
+    .about-full p { font-size: 1.05rem; }
+    .stat-item { padding: 20px 24px; }
+    .s-val { font-size: 1rem; }
+    .shot-img-wrap { max-height: 400px; }
+    .shot-img-wrap img { max-height: 400px; }
+}
+
+/* ── ACCESSIBILITY: reduced motion ─────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
     }
-    
-    .h-name {
-        font-size: 3rem;
-    }
-    
-    .cc-body {
-        font-size: 0.95rem;
-    }
-    
-    .h-desc {
-        font-size: 1.05rem;
-    }
-    
-    .about-full p {
-        font-size: 1.05rem;
-    }
-    
-    .stat-item {
-        padding: 20px 24px;
-    }
-    
-    .s-val {
-        font-size: 1rem;
-    }
-    
-    .shot-img-wrap {
-        max-height: 400px;
-    }
-    
-    .shot-img-wrap img {
-        max-height: 400px;
-    }
+    html { scroll-behavior: auto; }
 }
